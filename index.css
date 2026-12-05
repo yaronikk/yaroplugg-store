@@ -1403,54 +1403,43 @@ body { font-size: 14px; line-height: 1.5; }
 }
 
 
-/* Restore original social colors and blue seller contact */
+/* Brand marks and seller contact */
 .info-title-row .info-social { align-items: center; gap: 8px; }
 .info-title-row .instagram-icon-link,
 .info-title-row .telegram-icon-link {
-  display: grid;
-  place-items: center;
-  width: 32px;
-  min-width: 32px;
-  height: 32px;
-  min-height: 32px;
-  padding: 0;
-  border: 0;
-  border-radius: 8px;
-  background: transparent;
+  display: grid; place-items: center; width: 32px; min-width: 32px;
+  height: 32px; min-height: 32px; padding: 0; border: 0;
+  border-radius: 8px; background: transparent;
 }
-.info-title-row .instagram-icon-link svg { width: 24px; height: 24px; filter: none; }
-.info-title-row .telegram-icon-link .telegram-brand-mark { width: 24px; height: 24px; flex: 0 0 24px; }
-.info-social .telegram-brand-mark circle,
-.info-support-link .telegram-brand-mark circle,
-.marketplace-contact .telegram-brand-mark circle { fill: #229ED9 !important; }
-.info-social .telegram-brand-mark path,
-.info-support-link .telegram-brand-mark path,
-.marketplace-contact .telegram-brand-mark path { fill: #fff !important; }
+.info-title-row .instagram-icon-link svg,
+.info-title-row .telegram-icon-link .telegram-brand-mark {
+  display: block; width: 24px; height: 24px; flex: 0 0 24px;
+}
 .info-title-row .instagram-icon-link:hover,
 .info-title-row .telegram-icon-link:hover { background: rgba(0,0,0,.06); }
+.info-support-link .telegram-brand-mark { width: 20px; height: 20px; flex: 0 0 20px; }
 .marketplace-contact {
-  min-height: 48px;
-  border: 1px solid #229ed9 !important;
-  border-radius: 999px;
-  background: #229ed9 !important;
-  color: #fff !important;
+  min-height: 48px; border: 1px solid #229ed9 !important; border-radius: 999px;
+  background: #229ed9 !important; color: #fff !important;
   box-shadow: 0 5px 16px rgba(34,158,217,.2);
   transition: background-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
 .marketplace-contact span { color: #fff !important; }
 .marketplace-contact .telegram-brand-mark {
-  width: 24px !important;
-  height: 24px !important;
-  flex: 0 0 24px !important;
+  width: 25px !important; height: 25px !important; flex: 0 0 25px !important;
+  border: 1.5px solid rgba(255,255,255,.95); border-radius: 50%;
+  box-sizing: content-box; overflow: hidden;
 }
-.marketplace-contact .telegram-brand-mark circle { fill: #fff !important; }
-.marketplace-contact .telegram-brand-mark path { fill: #229ed9 !important; }
 .marketplace-contact:hover {
-  border-color: #168ac2 !important;
-  background: #168ac2 !important;
+  border-color: #168ac2 !important; background: #168ac2 !important;
   box-shadow: 0 7px 20px rgba(34,158,217,.28);
 }
 .marketplace-contact:focus-visible { outline: 2px solid #229ed9; outline-offset: 3px; }
-@media (prefers-reduced-motion: reduce) {
-  .marketplace-contact { transition: none; }
+@media (max-width: 380px) {
+  .info-title-row .instagram-icon-link, .info-title-row .telegram-icon-link {
+    width: 30px; min-width: 30px; height: 30px; min-height: 30px;
+  }
+  .info-title-row .instagram-icon-link svg,
+  .info-title-row .telegram-icon-link .telegram-brand-mark { width: 23px; height: 23px; flex-basis: 23px; }
 }
+@media (prefers-reduced-motion: reduce) { .marketplace-contact { transition: none; } }
