@@ -1301,3 +1301,57 @@ body { font-size: 14px; line-height: 1.5; }
 @media (max-width: 380px) {
   .marketplace-auth-badge { top: 7px; left: 7px; min-height: 25px; padding: 5px 8px; font-size: 10px; }
 }
+
+
+/* Final contrast and sizing overrides for the info socials and marketplace close button */
+.marketplace-detail-close {
+  color: #fff !important;
+}
+.marketplace-detail-close svg {
+  color: #fff !important;
+  stroke: #fff !important;
+}
+.info-title-row .instagram-icon-link,
+.info-title-row .telegram-icon-link {
+  width: 48px;
+  min-width: 48px;
+  height: 48px;
+  min-height: 48px;
+  padding: 2px;
+}
+.info-title-row .instagram-icon-link svg,
+.info-title-row .telegram-icon-link .telegram-brand-mark {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+}
+@media (max-width: 520px) {
+  .info-title-row .instagram-icon-link,
+  .info-title-row .telegram-icon-link {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+  }
+  .info-title-row .instagram-icon-link svg,
+  .info-title-row .telegram-icon-link .telegram-brand-mark {
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+  }
+}
+@media (max-width: 380px) {
+  .info-title-row .instagram-icon-link,
+  .info-title-row .telegram-icon-link {
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+    min-height: 40px;
+  }
+  .info-title-row .instagram-icon-link svg,
+  .info-title-row .telegram-icon-link .telegram-brand-mark {
+    width: 36px;
+    height: 36px;
+    flex-basis: 36px;
+  }
+}
