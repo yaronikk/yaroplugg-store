@@ -911,7 +911,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:1px solid 
 .marketplace-photo-viewer-image{display:block;max-width:min(94vw,1500px);max-height:88dvh;object-fit:contain;user-select:none;-webkit-user-drag:none;touch-action:none;cursor:grab;will-change:transform;transition:transform .18s cubic-bezier(.2,.75,.25,1)}
 .marketplace-photo-viewer-image.is-interacting{transition:none}
 .marketplace-photo-viewer-image:active{cursor:grabbing}
-.marketplace-photo-viewer-close{position:absolute;top:calc(16px + env(safe-area-inset-top));right:16px;z-index:2;width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(0,0,0,.16);border-radius:50%;background:rgba(30,30,30,.72);color:#000000}
+.marketplace-photo-viewer-close{position:absolute;top:calc(16px + env(safe-area-inset-top));right:16px;z-index:2;width:42px;height:42px;display:grid;place-items:center;border:1px solid rgba(0,0,0,.16);border-radius:50%;background:rgba(30,30,30,.72);color:#ffffff}
 .marketplace-photo-viewer-nav{position:absolute;top:50%;z-index:2;width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(0,0,0,.14);border-radius:50%;background:rgba(30,30,30,.62);color:#000000;transform:translateY(-50%)}
 .marketplace-photo-viewer-nav.is-previous{left:16px}
 .marketplace-photo-viewer-nav.is-previous svg{transform:rotate(90deg)}
