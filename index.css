@@ -1190,3 +1190,20 @@ body { font-size: 14px; line-height: 1.5; }
   .info-title-row .instagram-icon-link,
   .info-title-row .telegram-icon-link { width: 32px; height: 32px; }
 }
+
+/* Keep red favorite affordances visible in legacy hover selectors too */
+.product-card .favorite-button:hover,
+.marketplace-card .favorite-button:hover,
+.product-card:hover .favorite-button,
+.marketplace-card:hover .favorite-button {
+  background: #fff !important;
+  border-color: #fecdd3 !important;
+  box-shadow: 0 2px 8px rgba(17,24,39,.14) !important;
+  transform: scale(1.04) !important;
+}
+.product-card .favorite-button:has(.favorite-on):hover,
+.marketplace-card .favorite-button:has(.favorite-on):hover,
+.product-card:hover .favorite-button:has(.favorite-on),
+.marketplace-card:hover .favorite-button:has(.favorite-on) {
+  background: #fff1f2 !important;
+}
