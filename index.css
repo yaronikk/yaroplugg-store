@@ -1426,11 +1426,11 @@ body { font-size: 14px; line-height: 1.5; }
   transition: background-color .18s ease, box-shadow .18s ease, transform .18s ease;
 }
 .marketplace-contact span { color: #fff !important; }
-.marketplace-contact .telegram-brand-mark {
-  width: 25px !important; height: 25px !important; flex: 0 0 25px !important;
-  border: 1.5px solid rgba(255,255,255,.95); border-radius: 50%;
-  box-sizing: content-box; overflow: hidden;
+.marketplace-contact .telegram-contact-plane {
+  display: block; width: 23px !important; height: 21px !important;
+  flex: 0 0 23px !important; color: #fff !important;
 }
+.marketplace-contact .telegram-contact-plane path { fill: #fff !important; }
 .marketplace-contact:hover {
   border-color: #168ac2 !important; background: #168ac2 !important;
   box-shadow: 0 7px 20px rgba(34,158,217,.28);
