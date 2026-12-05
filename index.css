@@ -1044,3 +1044,27 @@ input,select,textarea{color:#111}
 @media(min-width:700px){.store-shell{max-width:1440px;margin:0 auto}.site-header{padding-right:clamp(24px,5vw,72px);padding-left:clamp(24px,5vw,72px)}.page-pad{padding-right:clamp(24px,5vw,72px);padding-left:clamp(24px,5vw,72px)}.hero-card{max-height:640px;aspect-ratio:2.2}.product-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 18px}.sheet{border-radius:26px;max-height:90dvh}.product-sheet,.cart-sheet{margin-bottom:20px}.modal-backdrop{align-items:center}}
 @media(min-width:1100px){.product-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px}.page-pad{padding-top:40px;padding-bottom:48px}.section-head{margin-top:34px}.product-media{border-radius:16px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+/* Contrast repairs for the light theme */
+.brand-logo,.profile-card img,.admin-login-card img{filter:brightness(0)}
+.language-switch button.active,.info-tabs button.active{background:#111;color:#fff}
+.primary-red,.admin-primary{background:#111;color:#fff;border-color:#111}
+.product-sheet-content .favorite-product-button{background:#fff;color:#111;border:1px solid #111;box-shadow:0 2px 8px rgba(0,0,0,.10)}
+.product-sheet-content .favorite-product-button:hover{background:#f2f2f2;color:#111}
+.option-row button.selected,.admin-size-grid button.selected{background:#111;color:#fff;border-color:#111}
+.close-button{background:#fff;color:#111}
+.icon-button,.bag-button{background:#fff;color:#111;border-color:#111}
+.favorite-button,.marketplace-card .favorite-button{background:rgba(0,0,0,.55);color:#fff}
+.favorite-button.favorite-on,.marketplace-card .favorite-button.favorite-on{color:#fff}
+.bag-count,.nav-badge{background:#111;color:#fff}
+.gallery-dots{background:rgba(0,0,0,.55)}
+.gallery-dots span{background:rgba(255,255,255,.55)}
+.gallery-dots span.active{background:#fff}
+.marketplace-gallery-dots button span{background:rgba(255,255,255,.55)}
+.marketplace-gallery-dots button.is-active span{background:#fff}
+.telegram-brand-mark path{fill:#229ed9!important}
+.info-support-link .telegram-brand-mark path,.info-social .telegram-brand-mark path{fill:#229ed9!important}
+.disabled-button:disabled,.admin-primary:disabled,.account-primary:disabled{background:#e5e5e5;color:#666;opacity:1}
+.info-tabs button{min-width:0;line-height:1.35;overflow-wrap:anywhere}
+@media(max-width:360px){.info-tabs button{padding:7px 3px;font-size:8px;letter-spacing:.02em}}
