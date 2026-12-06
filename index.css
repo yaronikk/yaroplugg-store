@@ -1534,3 +1534,109 @@ body { font-size: 14px; line-height: 1.5; }
   .seller-list-filters { display:none !important; }
   .seller-form-actions { bottom:calc(10px + env(safe-area-inset-bottom)); }
 }
+
+
+/* Marketplace selected state and seller listing polish */
+.marketplace-dropdown-check {
+  color: #fff !important;
+  border-color: #b8bec8 !important;
+  background: #fff !important;
+}
+.marketplace-dropdown-check svg {
+  width: 14px;
+  height: 14px;
+  color: #fff !important;
+  stroke: #fff !important;
+  stroke-width: 3;
+}
+.marketplace-dropdown-option.is-selected .marketplace-dropdown-check {
+  border-color: #111827 !important;
+  background: #111827 !important;
+}
+.seller-listing-info { gap: 7px; }
+.seller-listing-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-height: 26px;
+}
+.seller-listing-badges .seller-status,
+.seller-listing-badges .seller-legit-badge {
+  width: max-content;
+  min-height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 9px;
+  line-height: 1;
+  letter-spacing: .07em;
+}
+.seller-listing-badges .seller-status.approved {
+  border-color: #bbf7d0;
+  background: #f0fdf4;
+  color: #15803d;
+}
+.seller-listing-badges .seller-status.pending {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+.seller-listing-badges .seller-status.rejected,
+.seller-listing-badges .seller-status.deleted {
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+.seller-listing-badges .seller-status.sold {
+  border-color: #d1d5db;
+  background: #f3f4f6;
+  color: #4b5563;
+}
+.seller-listing-badges .seller-legit-badge.is-legit {
+  border-color: #86efac;
+  background: #f0fdf4;
+  color: #15803d;
+}
+.seller-listing-badges .seller-legit-badge.is-rep {
+  border-color: #fca5a5;
+  background: #fef2f2;
+  color: #b91c1c;
+}
+.seller-listing-likes {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  width: max-content;
+  min-height: 23px;
+  padding: 3px 8px;
+  border: 1px solid #fecdd3;
+  border-radius: 999px;
+  background: #fff1f2;
+  color: #be123c !important;
+  font-size: 9px !important;
+  font-weight: 750;
+  letter-spacing: .04em;
+}
+.seller-listing-likes svg { color: #e11d48; fill: #e11d48; stroke-width: 2; }
+.seller-listing-actions button:has(svg.lucide-trash-2):hover,
+.seller-listing-actions button:has(svg.lucide-trash-2):focus-visible {
+  border-color: #fda4af;
+  background: #fff1f2;
+  color: #e11d48;
+}
+.seller-listing-actions button:has(svg.lucide-trash-2):hover svg,
+.seller-listing-actions button:has(svg.lucide-trash-2):focus-visible svg {
+  color: #e11d48;
+  stroke: #e11d48;
+}
+@media (max-width: 560px) {
+  .seller-listing-info { gap: 6px; }
+  .seller-listing-info strong { white-space: normal; }
+  .seller-listing-badges { gap: 6px; }
+  .seller-listing-badges .seller-status,
+  .seller-listing-badges .seller-legit-badge { min-height: 23px; padding: 4px 7px; font-size: 8px; }
+}
