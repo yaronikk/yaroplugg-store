@@ -1640,3 +1640,40 @@ body { font-size: 14px; line-height: 1.5; }
   .seller-listing-badges .seller-status,
   .seller-listing-badges .seller-legit-badge { min-height: 23px; padding: 4px 7px; font-size: 8px; }
 }
+
+/* Compact red attention for incoming admin orders */
+.admin-section-tabs button .admin-order-attention-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border: 0;
+  border-radius: 999px;
+  background: #e11d48;
+  color: #fff;
+  font-size: 9px;
+  font-weight: 850;
+  line-height: 1;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 0 0 3px rgba(225,29,72,.09);
+}
+.admin-section-tabs button .admin-order-attention-badge.is-new-order {
+  background: #e11d48;
+  color: #fff;
+}
+.admin-orders .admin-toolbar h2 .admin-order-count {
+  flex: 0 0 23px;
+  width: 23px;
+  min-width: 23px;
+  height: 23px;
+  padding: 0;
+  border-radius: 999px;
+  background: #e11d48;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: 0 0 0 3px rgba(225,29,72,.08);
+}
