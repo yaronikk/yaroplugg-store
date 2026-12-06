@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react'
 import type { User } from '@supabase/supabase-js'
 import { Camera, CheckCircle2, LoaderCircle, LogOut, ShieldCheck, Trash2, UserRound } from 'lucide-react'
+import {TelegramPlane} from './BrandIcons'
 
 type AccountProfile = {
   display_name: string
@@ -340,7 +341,7 @@ export default function AccountPage({ supabase, user, loading, language }: Accou
 
           {!isTelegramMiniAppAccount && !hasVerifiedTelegramId && !identityProviders.includes('custom:telegram') && !identityProviders.includes('telegram') && (
             <button className="account-telegram" type="button" onClick={linkTelegram} disabled={busy}>
-              <span className="account-telegram-mark">➤</span> {t.linkTelegram}
+              <TelegramPlane className="account-telegram-mark"/> {t.linkTelegram}
             </button>
           )}
           <form className="account-card account-form" onSubmit={saveProfile}>
